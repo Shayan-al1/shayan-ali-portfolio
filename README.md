@@ -21,7 +21,7 @@ Needs Node.js 18 or newer (check with `node -v`).
    git add .
    git commit -m "Portfolio"
    git branch -M main
-   git remote add origin https://github.com/<your-username>/shayan-ali-portfolio.git
+   git remote add origin https://github.com/Shayan-al1/shayan-ali-portfolio.git
    git push -u origin main
    ```
 3. On vercel.com, sign in with GitHub, then **Add New > Project** and import the repository.
