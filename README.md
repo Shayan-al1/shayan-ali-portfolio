@@ -1,6 +1,20 @@
-# Shayan Ali – portfolio
+# Shayan Ali: portfolio
 
-React + GSAP (ScrollTrigger, ScrollToPlugin) + Tailwind CSS, built with Vite and ready to deploy on Vercel.
+My personal portfolio as a frontend developer working with React, Shopify and Squarespace. It shows my skills, experience and client work through interactive, scroll-driven sections.
+
+**Live site:** [shayan-ali-seven.vercel.app](https://shayan-ali-seven.vercel.app/)
+
+## Highlights
+
+- **Zoom-through intro:** scroll to dive through my name into the site
+- **Skills keyboard:** click a key, or type its letter, to see a skill and where I used it
+- **Work showcase:** screen recordings of real projects, including Shopify app admin UIs, client websites and my final year project
+- **Light and dark mode**, with responsive layouts for phones, tablets and large screens
+- **Accessibility:** reduced-motion support
+
+## Tech stack
+
+React, GSAP (ScrollTrigger, ScrollToPlugin) and Tailwind CSS, built with Vite and deployed on Vercel.
 
 ## Run it locally
 
